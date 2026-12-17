@@ -1,3 +1,5 @@
+![UK Railway Analytics: revenue, delays and refunds](8_Docs/cover.jpg)
+
 # UK Railway Journeys Analysis: Revenue, Delays & Refunds
 
 An end-to-end analytics project on UK rail ticket sales and train disruption (January to April 2024). It takes a flat ticket file, enriches it with official railway evidence, models it in **Databricks** with a **medallion ELT** pipeline, analyses it in **SQL**, tests the findings with a **statistical layer**, and presents everything in a seven-page **Power BI** dashboard.
@@ -243,15 +245,15 @@ Seven pages with a left navigation menu and drill-through from any route to the 
 
 | Page 1 | Page 2 | Page 3 |
 | --- | --- | --- |
-| ![Network at a Glance](8_Docs/images/page1_network_at_a_glance.jpg) | ![Where It Breaks](8_Docs/images/page2_where_it_breaks.jpg) | ![When and Why](8_Docs/images/page3_when_and_why.jpg) |
+| ![Network at a Glance](8_Docs/page1_network_at_a_glance.jpg) | ![Where It Breaks](8_Docs/page2_where_it_breaks.jpg) | ![When and Why](8_Docs/page3_when_and_why.jpg) |
 
 | Page 4 | Page 5 | Page 6 |
 | --- | --- | --- |
-| ![Money at Risk](8_Docs/images/page4_money_at_risk.jpg) | ![Customers and Tickets](8_Docs/images/page5_customers_and_tickets.jpg) | ![Route Profile](8_Docs/images/page6_route_profile.jpg) |
+| ![Money at Risk](8_Docs/page4_money_at_risk.jpg) | ![Customers and Tickets](8_Docs/page5_customers_and_tickets.jpg) | ![Route Profile](8_Docs/page6_route_profile.jpg) |
 
 | Page 7 |
 | --- |
-| ![Statistical Evidence](8_Docs/images/page%207%20statistical%20analysis%20.jpeg) |
+| ![Statistical Evidence](8_Docs/page%207%20%20statistical%20analysis%20.jpeg) |
 
 ---
 
@@ -268,7 +270,7 @@ The folders are numbered in the order the project runs. My own parts (ELT, data 
 | **5. SQL analysis** | `5_Analysis/` | `ANALYSIS_1_views`, `ANALYSIS_2_olap_operations`, `ANALYSIS_3_insight_evidence` (SQL), the SQL insights and OLAP documentation (PDF), and the impact analysis and route profile (PDF) |
 | **6. Dashboard** | `6_Dashboard/` | The Power BI file (`.pbix`), the DAX and dashboard documentation (PDF), and the infographic |
 | **7. Planning** | `7_Planning/` | Project proposal, success KPIs, timeline, risk assessment, task assignment and roles |
-| **8. Project documents and screenshots** | `8_Docs/` | Literature review, requirements gathering, system analysis and design, and `images/` (the dashboard screenshots used in this README) |
+| **8. Project documents and screenshots** | `8_Docs/` | Literature review, requirements gathering, system analysis and design, and the dashboard screenshots used in this README |
 
 ---
 
