@@ -257,6 +257,26 @@ Seven pages with a left navigation menu and drill-through from any route to the 
 
 ---
 
+## Dashboard screenshots
+
+All four are pages of the Power BI report in `6_Dashboard/`, shown with every slicer set to All.
+
+![Network at a Glance: the KPI row for January to April 2024 (£742K revenue, 32K tickets, 20K trains, 90.68% on time) with the disruption rate by week and the two denominators side by side, 9.32% of trains and 13.18% of tickets.](screenshots/uk-railway-overview.jpg)
+
+Network at a Glance: the KPI row for January to April 2024 (£742K revenue, 32K tickets, 20K trains, 90.68% on time) with the disruption rate by week and the two denominators side by side, 9.32% of trains and 13.18% of tickets.
+
+![Money at Risk: refund rate 26.8% against 84.05% of eligible tickets left unclaimed (£42.31K), split by delay band and railcard type, with one route holding most of the unclaimed compensation.](screenshots/uk-railway-revenue.jpg)
+
+Money at Risk: refund rate 26.8% against 84.05% of eligible tickets left unclaimed (£42.31K), split by delay band and railcard type, with one route holding most of the unclaimed compensation.
+
+![Where It Breaks: the station map of disruption, direct against connection routes, the routes that fail almost every time, and a route scorecard totalling 19,871 trains, 1,852 disrupted and 9.32%.](screenshots/uk-railway-breaks.jpg)
+
+Where It Breaks: the station map of disruption, direct against connection routes, the routes that fail almost every time, and a route scorecard totalling 19,871 trains, 1,852 disrupted and 9.32%.
+
+![Statistical Evidence: four tests with their effect sizes, and the page's own note that the tests are computed once on the full dataset so slicers do not change them.](screenshots/uk-railway-statistics.jpg)
+
+Statistical Evidence: four tests with their effect sizes, and the page's own note that the tests are computed once on the full dataset so slicers do not change them.
+
 ## 10. What is in this repository
 
 The folders are numbered in the order the project runs. My own parts (ELT, data preparation and the statistical layer) come first, then the modelling, analysis and dashboard work built on top of them.
