@@ -1,0 +1,140 @@
+# Output of: python 5_Analysis/profile_tables.py
+# Workbook: 2_Data/UK_Railway_Cleaned (1).xlsx
+# Run on 2027-01-01, pasted unedited.
+
+File: UK_Railway_Cleaned (1).xlsx
+Tables: 7
+
+Original Data
+  rows: 31,653   columns: 18   duplicate rows: 0
+  columns with nulls:
+    Reason for Delay: 27,481 (86.8%)
+    Railcard: 20,918 (66.1%)
+    Actual Arrival Time: 1,880 (5.9%)
+
+Stations
+  rows: 32   columns: 38   duplicate rows: 0
+  columns with nulls:
+    Unnamed: 27: 32 (100.0%)
+    Candidate Station Codes: 30 (93.8%)
+    Candidate Station Codes.1: 30 (93.8%)
+    Ticketing Station Group: 22 (68.8%)
+    ORR Interchanges 2023-24: 4 (12.5%)
+    NLC: 3 (9.4%)
+    Station Facility Owner 2023-24: 3 (9.4%)
+    OS Grid Easting: 3 (9.4%)
+    OS Grid Northing: 3 (9.4%)
+    Latitude: 3 (9.4%)
+    Longitude: 3 (9.4%)
+    Coordinate Source: 3 (9.4%)
+    ORR Entries and Exits 2023-24: 3 (9.4%)
+    ORR Usage Rank 2023-24: 3 (9.4%)
+    ORR Busiest Origin or Destination 2023-24: 3 (9.4%)
+    ORR Journeys to Busiest Origin or Destination 2023-24: 3 (9.4%)
+    Station Code: 1 (3.1%)
+    Station Name: 1 (3.1%)
+    Official Station Name: 1 (3.1%)
+    Identity Status: 1 (3.1%)
+    Region: 1 (3.1%)
+    Nation: 1 (3.1%)
+    Local Authority: 1 (3.1%)
+    Network Rail Region: 1 (3.1%)
+    Tickets Departing: 1 (3.1%)
+    Tickets Arriving: 1 (3.1%)
+    Revenue Departing: 1 (3.1%)
+    Revenue Arriving: 1 (3.1%)
+    Raw Names in File: 1 (3.1%)
+
+Routes & Operators
+  rows: 80   columns: 59   duplicate rows: 0
+  columns with nulls:
+    Unnamed: 36: 80 (100.0%)
+    Unnamed: 48: 80 (100.0%)
+    Timetable Limitation: 78 (97.5%)
+    Verified at Candidate Station: 75 (93.8%)
+    Operator: 66 (82.5%)
+    NRT Operator Code: 66 (82.5%)
+    NRT Code Key Name: 66 (82.5%)
+    Compensation Scheme: 66 (82.5%)
+    Scheme Source: 66 (82.5%)
+    Routes With Verified Direct Trains: 66 (82.5%)
+    Routes as Main Operator: 66 (82.5%)
+    Tickets as Main Operator: 66 (82.5%)
+    Revenue as Main Operator: 66 (82.5%)
+    Connection Example Legs: 66 (82.5%)
+    Operator Code Key Source: 66 (82.5%)
+    Connection Via: 62 (77.5%)
+    Connection Changes: 62 (77.5%)
+    Connection Example (min): 62 (77.5%)
+    Operators in Current-Services Reference Only: 61 (76.2%)
+    Reverse Direction Duration (min): 58 (72.5%)
+    Main Operator: 36 (45.0%)
+    Main Operator Evidence: 36 (45.0%)
+    Main Operator Scheme: 36 (45.0%)
+    Operators Verified (Dec 2023 Timetable): 34 (42.5%)
+    Schemes of Verified Operators: 34 (42.5%)
+    Tickets on Dates Without Published Direct Train: 34 (42.5%)
+    Verification Evidence: 19 (23.8%)
+    Straight-Line Distance (km): 18 (22.5%)
+    Implied Speed (km/h): 18 (22.5%)
+    Speed Check: 18 (22.5%)
+    Route Code: 16 (20.0%)
+    Route Name: 16 (20.0%)
+    Departure Station Code: 16 (20.0%)
+    Arrival Station Code: 16 (20.0%)
+    Departure Station: 16 (20.0%)
+    Arrival Station: 16 (20.0%)
+    Scheduled Duration (min): 16 (20.0%)
+    Asymmetric Duration Flag: 16 (20.0%)
+    Route Classification: 16 (20.0%)
+    Station Identity: 16 (20.0%)
+    Evidence Reference (NRT Dec 2023): 16 (20.0%)
+    Verified Operator Count: 16 (20.0%)
+    Mixed Scheme Flag: 16 (20.0%)
+    Compensation Scheme Applied: 16 (20.0%)
+    Scheme Status: 16 (20.0%)
+    Scheme Basis: 16 (20.0%)
+    Tickets: 16 (20.0%)
+    Revenue: 16 (20.0%)
+    Trains: 16 (20.0%)
+    Disrupted Trains: 16 (20.0%)
+    Train Disruption Rate: 16 (20.0%)
+
+Trains & Timetable
+  rows: 19,871   columns: 32   duplicate rows: 0
+  columns with nulls:
+    Unnamed: 17: 19,871 (100.0%)
+    Avg Delay When Delayed (min): 19,833 (99.8%)
+    Slot Key.1: 19,295 (97.1%)
+    Route Name.1: 19,295 (97.1%)
+    Departure Time (HH:MM).1: 19,295 (97.1%)
+    Runs: 19,295 (97.1%)
+    Delayed Runs: 19,295 (97.1%)
+    Cancelled Runs: 19,295 (97.1%)
+    Disrupted Runs: 19,295 (97.1%)
+    Tickets.1: 19,295 (97.1%)
+    Revenue.1: 19,295 (97.1%)
+    Refund Requests.1: 19,295 (97.1%)
+    Disruption Rate: 19,295 (97.1%)
+    Avg Tickets per Run: 19,295 (97.1%)
+    Chronic Slot Flag: 19,295 (97.1%)
+    Reason for Delay: 18,019 (90.7%)
+    Actual Arrival (HH:MM): 790 (4.0%)
+    Delay (min): 790 (4.0%)
+
+Enriched Tickets
+  rows: 31,653   columns: 39   duplicate rows: 0
+  columns with nulls:
+    Unnamed: 15: 31,653 (100.0%)
+    Main Operator: 5,048 (15.9%)
+    Delay (min): 1,880 (5.9%)
+    Delay (min).1: 1,880 (5.9%)
+
+Calendar
+  rows: 152   columns: 11   duplicate rows: 0
+  columns with nulls: none
+
+Change Log
+  rows: 7   columns: 3   duplicate rows: 0
+  columns with nulls: none
+
